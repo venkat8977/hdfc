@@ -20,3 +20,4 @@ public class Main {
         myCar.displayInfo(); // Output: 2024 Toyota
     }
 }
+// EC2 developer update
